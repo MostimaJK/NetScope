@@ -1,0 +1,19 @@
+{
+  "name": "netscope",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --config vite.local.config.ts --open /local.html",
+    "build": "vite build --config vite.local.config.ts",
+    "local": "python local_server.py"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "6.0.2",
+    "vite": "8.0.13",
+    "typescript": "5.9.3",
+    "react": "19.2.6",
+    "react-dom": "19.2.6"
+  },
+  "devDependencies": {}
+}
